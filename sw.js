@@ -1,4 +1,4 @@
-const CACHE_NAME = 'sebatdon-calc-v2-bridge225';
+const CACHE_NAME = 'sebatdon-calc-v2-bridge225-pngld';
 const ASSETS = [
   '/sebatdon-calc/',
   '/sebatdon-calc/index.html',
